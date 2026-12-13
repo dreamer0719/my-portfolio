@@ -2,9 +2,34 @@
 body {
     margin: 0;
     font-family: 'Helvetica Neue', Arial, sans-serif;
-    color: #333;
+    color: #312929;
 }
 
+.hidden {
+    display: none;
+}
+
+.category-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.category-buttons button {
+    font-size: 14px;
+    padding: 10px 20px;
+    border: 1px solid #000000;
+    background-color: transparent;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.category-buttons button:hover {
+    /*zoom effect on hover*/
+    background-color: #d1bfb2;
+}
 
 .portfolio-container {
     display: flex; 
@@ -13,16 +38,31 @@ body {
 }
 
 .artist-info {
-    margin-left: 80px; 
+    position: fixed;
+    margin-top:100px;
+    margin-left: 50px; 
     padding: 20px;
     box-sizing: border-box;
     align-items: center;
+    text-align: center;
 }
 
-.art-container {
-    display: flex; 
-    align-items: right;
-    justify-content: flex-start; 
+.gallery-content {
+    margin-top: 50px;
+    margin-left: 350px; 
+    padding: 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.art-piece {
+    display: inline-block;
+    margin: 5px;
+    width: 187px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 2px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 

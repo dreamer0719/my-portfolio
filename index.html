@@ -5,9 +5,11 @@
         <link rel="stylesheet" href="style.css">
 	</head>
 	<body>
-		<div class="portfolio-container">
+        <div class="portfolio-container">
+            
             <!-- artist info (fixed)-->
             <nav class="artist-info">
+                <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
                 <h1>Dreamer Good9</h1>
                 <p>Condensation.</p>
                 <p>
@@ -15,11 +17,16 @@
                     <a href="https://www.instagram.com/dreamer_good9/" target="_blank">Instagram</a>
                 </p> 
             </nav>
-        </div>
         
-        <!-- artwork section -->
-        <div class="art-container">
-            <nav class="artwork">
+            <!-- artwork section (scrollable) -->
+            <main class="gallery-content">
+                <!-- categories buttons-->
+                <div class="category-buttons">
+                    <button onclick="showCategory('full color illustrations')">Full Color Illustrations</button>
+                    <button onclick="showCategory('line art')">Line Art</button>
+                </div>
+
+                <!--full color category (visible first)-->
                 <section id="full color illustrations">
                     <h2>Full Color Illustrations</h2>
                     <div class="art-grid">
@@ -28,7 +35,8 @@
                         <div class="art-piece">art piece 3</div>
                     </div>
                 </section>
-                <section id="line art">
+                <!--line art category (hidden)-->
+                <section id="line art" class="art-section hidden">
                     <h2>Line Art</h2>
                     <div class="art-grid">
                         <div class="art-piece">art piece 4</div>
@@ -36,7 +44,7 @@
                         <div class="art-piece">art piece 6</div>
                     </div>
                 </section>
-            </nav>
+            </main>
         </div>
 	</body>
 </html>
