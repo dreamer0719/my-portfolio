@@ -9,6 +9,7 @@ will be a pop up that shows full image of the art piece-->
 	<head>
 		<title>Dreamer Portfolio</title>
         <link rel="stylesheet" href="static/style.css">
+        <script src="static/script.js"></script>
 	</head>
 	<body>
         <div class="portfolio-container">
@@ -26,24 +27,33 @@ will be a pop up that shows full image of the art piece-->
         
             <!-- artwork section (scrollable) -->
             <main class="gallery-content">
-                <!-- categories buttons-->
-                <div class="category-buttons">
-                    <button onclick="showCategory('full color illustrations')">Full Color Illustrations</button>
-                    <button onclick="showCategory('line art')">Line Art</button>
+                <!--the colored box wrapping buttons & title-->
+                <div class="title-box">
+                    <div class="category-buttons">
+                        <button onclick="showCategory('full color illustrations')">Full Color Illustrations</button>
+                        <button onclick="showCategory('line art')">Line Art</button>
+                    </div>
+
+                    <h2 class="category-name">Full Color Illustrations</h2>
                 </div>
 
                 <!--full color category (visible first)-->
-                <section id="full color illustrations">
-                    <h2>Full Color Illustrations</h2>
+                <section id="full color illustrations" class="category-name">
+    
                     <div class="art-grid">
                         <div class="art-piece">art piece 1</div>
                         <div class="art-piece">art piece 2</div>
                         <div class="art-piece">art piece 3</div>
+                        <div class="art-piece">art piece 4</div>
+                        <div class="art-piece">art piece 5</div>
+                        <div class="art-piece">art piece 6</div>
+                        <div class="art-piece">art piece 7</div>
+                        <div class="art-piece">art piece 8</div>
                     </div>
                 </section>
                 <!--line art category (hidden)-->
                 <section id="line art" class="art-section hidden">
-                    <h2>Line Art</h2>
+                    
                     <div class="art-grid">
                         <div class="art-piece">art piece 4</div>
                         <div class="art-piece">art piece 5</div>
